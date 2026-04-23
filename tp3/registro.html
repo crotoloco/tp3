@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameWiki | Registro de Gamer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Exo+2:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <div class="bg-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- HEADER (mismo que index.html) -->
+    <header>
+      <div class="header-inner">
+        <div class="logo-wrap">
+          <img src="img/logo.png" alt="Logo de GameWiki, ícono de control de videojuegos" class="logo-img" />
+          <div class="header-text">
+            <h1>GameWiki</h1>
+            <p class="tagline">La enciclopedia definitiva del mundo gamer</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- NAV (con enlace de vuelta a Inicio) -->
+    <nav>
+      <div class="nav-inner">
+        <ul>
+          <li><a href="index.html">⌂ Inicio</a></li>
+          <li><a href="index.html#destacado">★ Destacado</a></li>
+          <li><a href="index.html#ranking">🏆 Ranking</a></li>
+          <li><a href="registro.html">✉ Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+      <div class="form-page">
+        <section class="seccion">
+          <h2 class="sec-title"><span class="tag-line">// REGISTRO DE GAMER</span></h2>
+          <p class="form-intro">
+            Creá tu cuenta y unite a la comunidad de <strong>GameWiki</strong>.
+            Accedé a reseñas exclusivas, listas personalizadas y mucho más.
+          </p>
+
+          <article class="tarjeta form-card">
+            <form action="#" method="post">
+
+              <!-- A. DATOS PERSONALES -->
+              <fieldset class="form-grupo">
+                <legend>A — Datos Personales</legend>
+
+                <div class="campo">
+                  <label for="usuario">Nombre de Usuario</label>
+                  <input
+                    type="text"
+                    id="usuario"
+                    name="usuario"
+                    placeholder="Slayer99"
+                  />
+                </div>
+
+                <div class="campo">
+                  <label for="email">Correo Electrónico <span class="req">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="tu@correo.com"
+                    required
+                  />
+                </div>
+
+                <div class="campo">
+                  <label for="password">Contraseña</label>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Mínimo 8 caracteres"
+                  />
+                </div>
+
+                <div class="campo">
+                  <label for="fecha">Fecha de Nacimiento</label>
+                  <input
+                    type="date"
+                    id="fecha"
+                    name="fecha"
+                  />
+                </div>
+              </fieldset>
+
+              <!-- B. PREFERENCIAS -->
+              <fieldset class="form-grupo">
+                <legend>B — Preferencias Gamer</legend>
+
+                <div class="campo">
+                  <label for="juego">Juego o Categoría Favorita</label>
+                  <select id="juego" name="juego">
+                    <option value="">— Seleccioná tu categoría —</option>
+                    <option value="rpg">RPG (The Witcher, Elden Ring)</option>
+                    <option value="aventura">Aventura (Zelda, God of War)</option>
+                    <option value="shooter">Shooter (Call of Duty, Halo)</option>
+                    <option value="deportes">Deportes (FIFA, NBA 2K)</option>
+                    <option value="indie">Indie (Hollow Knight, Celeste)</option>
+                  </select>
+                </div>
+              </fieldset>
+
+              <!-- C. MEMBRESÍA (Radio Buttons) -->
+              <fieldset class="form-grupo">
+                <legend>C — Tipo de Membresía</legend>
+
+                <div class="radio-grupo">
+                  <label class="radio-label">
+                    <input type="radio" name="membresia" value="gratuita" checked />
+                    <span class="radio-custom"></span>
+                    <div class="radio-info">
+                      <strong>Membresía Gratuita</strong>
+                      <small>Acceso básico a la wiki y foros</small>
+                    </div>
+                  </label>
+
+                  <label class="radio-label radio-vip">
+                    <input type="radio" name="membresia" value="vip" />
+                    <span class="radio-custom"></span>
+                    <div class="radio-info">
+                      <strong>Membresía VIP ✦</strong>
+                      <small>Sin ads · Reseñas anticipadas · Badge exclusivo</small>
+                    </div>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- D. TÉRMINOS Y CONDICIONES (Checkbox) -->
+              <fieldset class="form-grupo">
+                <legend>D — Términos y Condiciones</legend>
+
+                <label class="checkbox-label">
+                  <input type="checkbox" id="terminos" name="terminos" required />
+                  <span class="checkbox-custom"></span>
+                  Acepto los <a href="#">términos y condiciones</a> del sitio <span class="req">*</span>
+                </label>
+
+                <label class="checkbox-label">
+                  <input type="checkbox" id="novedades" name="novedades" checked />
+                  <span class="checkbox-custom"></span>
+                  Quiero recibir novedades, lanzamientos y noticias gamer
+                </label>
+              </fieldset>
+
+              <!-- E. BOTÓN ENVIAR -->
+              <button type="submit" class="boton boton-submit">
+                ¡Crear cuenta y jugar! 🎮
+              </button>
+
+              <p class="form-note">* Campos obligatorios</p>
+
+            </form>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER (mismo que index.html) -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <p class="footer-logo">GameWiki</p>
+            <p class="footer-desc">La enciclopedia definitiva del mundo gamer.</p>
+          </div>
+          <div class="footer-links">
+            <h3>Redes Sociales</h3>
+            <ul class="footer-redes">
+              <li><a href="https://twitter.com" target="_blank">Twitter / X</a></li>
+              <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+              <li><a href="https://discord.com" target="_blank">Discord</a></li>
+              <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h3>Sitio</h3>
+            <ul class="footer-redes">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="index.html#ranking">Ranking</a></li>
+              <li><a href="registro.html">Registro</a></li>
+              <li><a href="mailto:info@gamewiki.com">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 GameWiki — Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

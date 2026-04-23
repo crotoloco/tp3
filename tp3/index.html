@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameWiki | La Enciclopedia Gamer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Exo+2:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <!-- Partículas de fondo -->
+    <div class="bg-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="header-inner">
+        <div class="logo-wrap">
+          <!-- Imagen con ruta relativa (carpeta local /img) -->
+          <img src="img/logo.png" alt="Logo de GameWiki, ícono de control de videojuegos" class="logo-img" />
+          <div class="header-text">
+            <h1>GameWiki</h1>
+            <p class="tagline">La enciclopedia definitiva del mundo gamer</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== NAV ===== -->
+    <nav>
+      <div class="nav-inner">
+        <ul>
+          <li><a href="#inicio">⌂ Inicio</a></li>
+          <li><a href="#destacado">★ Destacado</a></li>
+          <li><a href="#ranking">🏆 Ranking</a></li>
+          <li><a href="registro.html">✉ Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== MAIN ===== -->
+    <main id="inicio">
+      <div class="layout-grid">
+
+        <!-- ── Columna principal ── -->
+        <div class="col-main">
+
+          <!-- ARTÍCULO DESTACADO -->
+          <section id="destacado" class="seccion">
+            <h2 class="sec-title"><span class="tag-line">// ARTÍCULO DESTACADO</span></h2>
+
+            <article class="tarjeta article-card">
+              <div class="article-img-wrap">
+                <!-- Imagen con ruta absoluta (de internet) -->
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/The_Legend_of_Zelda_Breath_of_the_Wild.jpg/220px-The_Legend_of_Zelda_Breath_of_the_Wild.jpg"
+                  alt="Portada oficial de The Legend of Zelda: Breath of the Wild, mostrando a Link mirando el horizonte de Hyrule"
+                  class="article-img"
+                />
+                <div class="img-badge">GOTY</div>
+              </div>
+
+              <div class="article-body">
+                <div class="meta-info">
+                  <span class="tag">Acción / Aventura</span>
+                  <span class="tag">Nintendo Switch</span>
+                  <span class="tag">2017</span>
+                </div>
+
+                <h3>The Legend of Zelda: Breath of the Wild</h3>
+
+                <p>
+                  <strong>Breath of the Wild</strong> revolucionó el género de mundo abierto
+                  al entregar al jugador una libertad sin precedentes. Desarrollado por
+                  <em>Nintendo EPD</em> bajo la dirección de <strong>Shigeru Miyamoto</strong>,
+                  este título redefinió lo que un juego de <em>La Leyenda de Zelda</em>
+                  podía ser.
+                </p>
+                <p>
+                  El jugador controla a <strong>Link</strong> despertando sin memoria en el
+                  Santuario de la Resurrección, con la misión de derrotar a
+                  <em>Calamidad Ganon</em> y salvar el reino de <strong>Hyrule</strong>.
+                  Cada montaña puede escalarse, cada objeto puede usarse creativamente
+                  y el mundo reacciona de forma completamente física y lógica.
+                </p>
+                <p>
+                  Ganó más de <strong>200 premios</strong> a Juego del Año y vendió
+                  más de <em>30 millones de copias</em>, convirtiéndose en uno de los
+                  videojuegos más aclamados de la historia.
+                </p>
+
+                <a
+                  href="https://es.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild"
+                  target="_blank"
+                  class="boton-link"
+                >
+                  Ver en Wikipedia ↗
+                </a>
+              </div>
+            </article>
+          </section>
+
+          <!-- TOP 5 RANKING -->
+          <section id="ranking" class="seccion">
+            <h2 class="sec-title"><span class="tag-line">// TOP 5 JUEGOS DE LA HISTORIA</span></h2>
+
+            <ol class="ranking-lista">
+              <li class="tarjeta ranking-item">
+                <div class="rank-badge">
+                  <span class="rank-num">01</span>
+                  <span class="rank-label">MEJOR</span>
+                </div>
+                <div class="rank-info">
+                  <strong>The Legend of Zelda: Breath of the Wild</strong>
+                  <span class="plat">Nintendo Switch · 2017</span>
+                  <p>Libertad total, física revolucionaria y un mundo vivo que cambió los estándares del género.</p>
+                </div>
+              </li>
+
+              <li class="tarjeta ranking-item">
+                <div class="rank-badge">
+                  <span class="rank-num">02</span>
+                </div>
+                <div class="rank-info">
+                  <strong>Red Dead Redemption 2</strong>
+                  <span class="plat">PS4 / Xbox One · 2018</span>
+                  <p>Una obra maestra narrativa y visual. El western más inmersivo jamás creado.</p>
+                </div>
+              </li>
+
+              <li class="tarjeta ranking-item">
+                <div class="rank-badge">
+                  <span class="rank-num">03</span>
+                </div>
+                <div class="rank-info">
+                  <strong>The Witcher 3: Wild Hunt</strong>
+                  <span class="plat">PC / PS4 / Xbox · 2015</span>
+                  <p>El mejor RPG de mundo abierto con una narrativa y personajes inolvidables.</p>
+                </div>
+              </li>
+
+              <li class="tarjeta ranking-item">
+                <div class="rank-badge">
+                  <span class="rank-num">04</span>
+                </div>
+                <div class="rank-info">
+                  <strong>Elden Ring</strong>
+                  <span class="plat">PC / PS5 / Xbox · 2022</span>
+                  <p>FromSoftware y George R.R. Martin crearon el desafío más épico de la generación.</p>
+                </div>
+              </li>
+
+              <li class="tarjeta ranking-item">
+                <div class="rank-badge">
+                  <span class="rank-num">05</span>
+                </div>
+                <div class="rank-info">
+                  <strong>God of War (2018)</strong>
+                  <span class="plat">PS4 / PC · 2018</span>
+                  <p>Kratos reinventado. La mejor relación padre-hijo en la historia del gaming.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+        </div><!-- /col-main -->
+
+        <!-- ── ASIDE ── -->
+        <aside class="col-aside">
+
+          <div class="tarjeta aside-card">
+            <h2 class="aside-title">👾 Sobre el Editor</h2>
+            <!-- Imagen ruta relativa (también usada aquí) -->
+            <img src="img/logo.png" alt="Avatar del editor, logo de GameWiki" class="autor-img" />
+            <p>
+              Wiki mantenida por <strong>PixelHunter_99</strong>, gamer desde los 7 años
+              con más de 3.000 horas en Steam. Especialista en RPGs, shooters y juegos indie.
+            </p>
+            <blockquote>
+              "Los videojuegos son el único arte donde el espectador se convierte en protagonista."
+            </blockquote>
+            <a href="registro.html" class="boton">Unirse a GameWiki</a>
+          </div>
+
+          <div class="tarjeta aside-card aside-novedades">
+            <h2 class="aside-title">🔥 Novedades</h2>
+            <ul class="novedades-lista">
+              <li>
+                <span class="novedad-fecha">Jun 2025</span>
+                <span>GTA VI — Lanzamiento confirmado</span>
+              </li>
+              <li>
+                <span class="novedad-fecha">May 2025</span>
+                <span>Nintendo Switch 2 — Review completo</span>
+              </li>
+              <li>
+                <span class="novedad-fecha">Abr 2025</span>
+                <span>Elden Ring DLC — Shadow of the Erdtree</span>
+              </li>
+              <li>
+                <span class="novedad-fecha">Mar 2025</span>
+                <span>The Witcher 4 — Primer tráiler oficial</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tarjeta aside-card aside-stats">
+            <h2 class="aside-title">📊 Stats</h2>
+            <ul class="stats-lista">
+              <li>
+                <span class="stat-num">4.850</span>
+                <span class="stat-label">Juegos</span>
+              </li>
+              <li>
+                <span class="stat-num">120K</span>
+                <span class="stat-label">Gamers</span>
+              </li>
+              <li>
+                <span class="stat-num">9.200</span>
+                <span class="stat-label">Reseñas</span>
+              </li>
+            </ul>
+          </div>
+
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <p class="footer-logo">GameWiki</p>
+            <p class="footer-desc">La enciclopedia definitiva del mundo gamer.</p>
+          </div>
+          <div class="footer-links">
+            <h3>Redes Sociales</h3>
+            <ul class="footer-redes">
+              <li><a href="https://twitter.com" target="_blank">Twitter / X</a></li>
+              <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+              <li><a href="https://discord.com" target="_blank">Discord</a></li>
+              <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h3>Sitio</h3>
+            <ul class="footer-redes">
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#ranking">Ranking</a></li>
+              <li><a href="registro.html">Registro</a></li>
+              <li><a href="mailto:info@gamewiki.com">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 GameWiki — Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

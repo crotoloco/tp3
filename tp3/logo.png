@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a0533"/>
+      <stop offset="100%" stop-color="#0a0015"/>
+    </radialGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#bg)" stroke="url(#glow)" stroke-width="3"/>
+  <!-- Controller body -->
+  <rect x="40" y="75" width="120" height="70" rx="35" ry="35" fill="none" stroke="url(#glow)" stroke-width="4"/>
+  <!-- Left joystick -->
+  <circle cx="70" cy="105" r="14" fill="none" stroke="#a855f7" stroke-width="3"/>
+  <circle cx="70" cy="105" r="5" fill="#a855f7"/>
+  <!-- Right joystick -->
+  <circle cx="130" cy="115" r="14" fill="none" stroke="#06b6d4" stroke-width="3"/>
+  <circle cx="130" cy="115" r="5" fill="#06b6d4"/>
+  <!-- D-pad -->
+  <rect x="56" y="122" width="8" height="20" rx="2" fill="#a855f7"/>
+  <rect x="48" y="130" width="24" height="8" rx="2" fill="#a855f7"/>
+  <!-- ABXY buttons -->
+  <circle cx="143" cy="88" r="5" fill="#f43f5e"/>
+  <circle cx="155" cy="96" r="5" fill="#f59e0b"/>
+  <circle cx="131" cy="96" r="5" fill="#10b981"/>
+  <circle cx="143" cy="104" r="5" fill="#3b82f6"/>
+  <!-- Text -->
+  <text x="100" y="168" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="14" font-weight="900" fill="url(#glow)" letter-spacing="4">GAMEWIKI</text>
+</svg>
